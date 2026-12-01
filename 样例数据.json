@@ -1,0 +1,28 @@
+[
+  [
+    {
+      "id": "B1",
+      "name": "Robot Maps"
+    },
+    {
+      "id": "B2",
+      "name": "Data Notes"
+    }
+  ],
+  [
+    {
+      "id": "B2",
+      "name": "Data Notes"
+    },
+    {
+      "id": "B3",
+      "name": "Green Buildings"
+    }
+  ],
+  [
+    {
+      "id": "B4",
+      "name": "Cloud Basics"
+    }
+  ]
+]
